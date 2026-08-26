@@ -1,0 +1,19 @@
+type: edu
+files:
+  - name: src/parking/Main.kt
+    visible: true
+    learner_created: false
+  - name: test/ParkingTest.kt
+    learner_created: false
+  - name: src/parking/Car.kt
+    visible: true
+    learner_created: true
+  - name: src/parking/ParkingLot.kt
+    visible: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/75/stages/418/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Wed, 26 Aug 2026 21:22:06 UTC"
+record: -1

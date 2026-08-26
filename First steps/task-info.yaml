@@ -1,0 +1,13 @@
+type: edu
+files:
+  - name: src/parking/Main.kt
+    visible: true
+    learner_created: false
+  - name: test/ParkingTest.java
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/75/stages/416/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Wed, 26 Aug 2026 20:01:41 UTC"
+record: -1
